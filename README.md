@@ -12,8 +12,8 @@ pip install git+https://github.com/bugshunter666/proxycheck
 proxycheck contracts/
 ```
 
-That is the whole install. `solidity-proxycheck` is the distribution name because
-`proxycheck` is already taken on PyPI; the command is still `proxycheck`. Without
+That is the whole install. The PyPI name `proxycheck` belongs to an unrelated package, and this is not published
+there. The command is `proxycheck`. Without
 installing:
 
 ```bash
