@@ -8,7 +8,7 @@ gap before the next upgrade collides with it.
 ## Install and run
 
 ```bash
-pip install solidity-proxycheck
+pip install git+https://github.com/bugshunter666/proxycheck
 proxycheck contracts/
 ```
 
@@ -20,7 +20,7 @@ installing:
 python3 proxycheck.py contracts/
 ```
 
-Python 3.8 or newer, no dependencies.
+No dependencies. Written for Python 3.8 or newer; run here on 3.10.
 
 ## What it prints
 
