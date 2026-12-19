@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solidity-proxycheck"
+version = "1.0.0"
+description = "Report upgradeability mistakes in Solidity: uninitialised implementations, unguarded initializers, single-key upgrades, missing storage gaps"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Ahmed Ayman"}]
+keywords = ["solidity", "security", "upgradeable", "proxy", "static-analysis"]
+
+[project.scripts]
+proxycheck = "proxycheck:main"
+
+[tool.setuptools]
+py-modules = ["proxycheck"]

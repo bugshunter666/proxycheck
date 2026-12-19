@@ -1,0 +1,24 @@
+name: "proxycheck"
+description: "Report upgradeability mistakes in Solidity: uninitialised implementations, unguarded initializers, single-key upgrades, missing storage gaps"
+author: "Ahmed Ayman"
+branding:
+  icon: "layers"
+  color: "purple"
+inputs:
+  path:
+    description: "Solidity file or directory to scan"
+    required: false
+    default: "."
+  strict:
+    description: "Fail the step when a HIGH finding is present"
+    required: false
+    default: "true"
+runs:
+  using: "composite"
+  steps:
+    - name: Run proxycheck
+      shell: bash
+      run: |
+        args=()
+        if [ "${{ inputs.strict }}" = "true" ]; then args+=(--strict); fi
+        python3 "$GITHUB_ACTION_PATH/proxycheck.py" "${{ inputs.path }}" ${args[@]+"${args[@]}"}
