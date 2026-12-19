@@ -48,6 +48,9 @@ examples/vulnerable/Vault.sol:8  MEDIUM  storage-gap-missing
 `--json` for machines, `--strict` to exit 1 on any HIGH, `--quiet` to drop the
 footer. The fixed example in `examples/fixed/Vault.sol` produces no findings.
 
+Exit codes: `0` the check ran, `1` a HIGH was found and `--strict` was given, `2` a usage
+error, which is the argument parser's default in this build.
+
 ## The four checks
 
 1. **`initializer-unguarded`** (HIGH): a function named `initialize*` or `init*`
