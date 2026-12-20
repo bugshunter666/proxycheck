@@ -1,5 +1,7 @@
 # proxycheck
 
+[![test](https://github.com/bugshunter666/proxycheck/actions/workflows/test.yml/badge.svg)](https://github.com/bugshunter666/proxycheck/actions/workflows/test.yml)
+
 Reports the upgradeability mistakes that are visible in Solidity source: an
 implementation anyone can initialise, an initializer that can be called twice, an
 upgrade authority that is one key with no delay, and a contract with no storage
