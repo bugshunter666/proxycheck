@@ -10,7 +10,7 @@ gap before the next upgrade collides with it.
 ## Install and run
 
 ```bash
-pip install git+https://github.com/bugshunter666/proxycheck
+pipx install git+https://github.com/bugshunter666/proxycheck
 proxycheck contracts/
 ```
 
